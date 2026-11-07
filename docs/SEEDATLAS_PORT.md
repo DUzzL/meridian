@@ -6,12 +6,11 @@ Minecraft version the Fabric version offers (1.1 to 26.3).
 
 ## Reference sources (read only)
 
-- Engine: `DUzzL/Seed-Atlas` main, `seedatlas-engine/` (`*.c`, `*.h`,
-  `tables/`). Local clone:
-  `/path/to/local-clones`
-- Glue: `DUzzL/seed-atlas-xaero` main, `src/main/native/seedatlas_xaero.c`
-  (ABI 6). Local clone:
-  `/path/to/local-clones`
+- Engine: https://github.com/DUzzL/Seed-Atlas, `seedatlas-engine/` (`*.c`,
+  `*.h`, `tables/`), ported at commit `fc2c628`; `main` at `2539698` only
+  changed build and test files since.
+- Glue: https://github.com/DUzzL/seed-atlas-xaero, `src/main/native/seedatlas_xaero.c`
+  (ABI 6), compared at commit `58c70ff` (release 2.0.0).
 
 Never open anything of Xaero's (no decompiled code, jars or assets).
 
