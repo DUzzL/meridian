@@ -566,7 +566,7 @@ Neue Tests:
 
 ## Audit-Korrekturen (D-039)
 
-Das Audit (`docs/AUDIT_REPORT.md`, Commit `92c0fd5`) fand 6 hohe, 23 mittlere und 13 niedrige Punkte. Alle sind bearbeitet; was bewusst entschieden wurde und was offen bleibt, steht in D-039.
+Das interne Audit (Commit `92c0fd5`) fand 6 hohe, 23 mittlere und 13 niedrige Punkte. Alle sind bearbeitet; was bewusst entschieden wurde und was offen bleibt, steht in D-039.
 
 - **Behoben, die hohen Punkte:**
   - Todespunkte bleiben, bis man einmal weg war und zurückkommt (AUD-001).

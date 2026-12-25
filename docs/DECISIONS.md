@@ -4,7 +4,7 @@ Kleinere Entscheidungen, die ich selbst getroffen habe. Größere sind als **off
 
 ## D-001: Entwicklungssystem ist macOS, nicht Windows
 
-`TASK.md` nennt einen Windows-PC. Die tatsächliche Umgebung ist macOS (Apple Silicon):
+Die Aufgabenstellung nennt einen Windows-PC. Die tatsächliche Umgebung ist macOS (Apple Silicon):
 
 - Horizon-Nightly unter `~/Library/Application Support/horizon-launcher/versions/`,
 - Prism unter `~/Library/Application Support/PrismLauncher` mit der Instanz `26.3`.
@@ -13,7 +13,7 @@ Ich arbeite mit diesen Pfaden. CI baut zusätzlich auf Windows und Linux.
 
 ## D-002: Minecraft-Version 26.3
 
-`TASK.md` nennt 26.2 für Seed Atlas. Der lokale Seed-Atlas-Stand (`seed-atlas-xaero` 0.5.1), die Prism-Instanz und Horizon verwenden aber **26.3**. Ziel und Paritäts-Fixtures richten sich deshalb nach 26.3.
+Die Aufgabenstellung nennt 26.2 für Seed Atlas. Der lokale Seed-Atlas-Stand (`seed-atlas-xaero` 0.5.1), die Prism-Instanz und Horizon verwenden aber **26.3**. Ziel und Paritäts-Fixtures richten sich deshalb nach 26.3.
 
 ## D-003: Schichtenarchitektur mit eigener Host-Schnittstelle
 
@@ -496,7 +496,7 @@ Auf Wunsch, mit Vorrang für die Leistung: Weit draußen genügt ein ungefähres
   - Teleportieren und Teilen gehen nur in der Welt, in der man ist.
   - Beim Schließen der Screens springt die Auswahl auf „auto“ zurück.
 
-## D-039: Korrekturen aus dem Audit (`docs/AUDIT_REPORT.md`)
+## D-039: Korrekturen aus dem internen Audit
 
 Das Audit vom 2026-11-07 (Commit `92c0fd5`) fand 42 Punkte (AUD-001 bis AUD-042). Was dabei bewusst entschieden wurde:
 

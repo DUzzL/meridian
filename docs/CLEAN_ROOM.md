@@ -42,7 +42,7 @@ Die Quellenspalte in `FEATURES.md` und `KEYBINDS.md` nennt für jedes Feature di
 | Weltkarte (WM) | S3/S4 (Vollbild, Zoom/Pan, Speichern, Höhlen, Dimensionen, Rechtsklick, PNG, Kartenauswahl), O2 |
 | Kontexte (CTX) | S1–S4 (Serveradresse, Unterwelten, Kartenauswahl-Modi, Bestätigung) |
 | Einstellungen (SET), Server-Regeln (SRV) | S1–S4, O2 (Profile, Serverprofile) |
-| Import/Export (IO) | `TASK.md`, S3 (PNG) |
+| Import/Export (IO) | Aufgabenstellung, S3 (PNG) |
 | Hotkeys | O1 (verbindlich); Abweichung von S1 (I/O-Zoom) zugunsten von O1 aufgelöst |
 | Seed Atlas (SA) | SA |
 

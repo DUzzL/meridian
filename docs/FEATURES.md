@@ -9,7 +9,7 @@ Alle Features von Minimap- und Weltkarten-Referenz, die sich aus erlaubten Quell
 - O1: `options.txt` der Prism-Instanz
 - O2: vom Spiel erzeugte Konfigdateien unter `config/xaero/` (Einstellungsnamen und Standardwerte)
 - O3: Beobachtung im Spiel (offen)
-- T: `TASK.md`
+- T: Aufgabenstellung
 
 **Priorität:**
 
